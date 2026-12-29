@@ -4,7 +4,7 @@
 
 [Webサイト](https://iwasakida.github.io/?lang=ja) · [研究](https://iwasakida.github.io/research/?lang=ja) · [プロジェクト](https://iwasakida.github.io/projects/) · [講演](https://iwasakida.github.io/talks/) · [LinkedIn](https://www.linkedin.com/in/daiki-iwasaki-76a332255/) · [arXiv](https://arxiv.org/abs/2311.17414)
 
-東京で**デロイト トーマツ ファイナンシャルアドバイザリーのデータサイエンティスト**として、機械学習・数理最適化・業務自動化による財務およびビジネス課題の解決に取り組んでいます（以前は有限責任監査法人トーマツ Audit Analytics 所属）。2024 年に名古屋大学大学院理学研究科（銀河進化研究室）で修士（理学）、2022 年に熊本大学理学部で学士（理学）を取得しました。
+東京で**合同会社デロイト トーマツのデータサイエンティスト**として、機械学習・数理最適化・業務自動化による財務およびビジネス課題の解決に取り組んでいます（以前は有限責任監査法人トーマツ Audit Analytics 所属）。2024 年に名古屋大学大学院理学研究科（銀河進化研究室）で修士（理学）、2022 年に熊本大学理学部で学士（理学）を取得しました。
 
 本業の合間には、SDSS・DESI・JWST・IllustrisTNG などの公開データを用いた銀河進化 × 機械学習の研究や、個人開発の Web アプリを公開しています。詳細は **[iwasakida.github.io](https://iwasakida.github.io/?lang=ja)** にまとめています。
 

@@ -4,7 +4,7 @@ English · [日本語](README.ja.md)
 
 [Website](https://iwasakida.github.io/) · [Research](https://iwasakida.github.io/research/) · [Projects](https://iwasakida.github.io/projects/) · [Talks](https://iwasakida.github.io/talks/) · [LinkedIn](https://www.linkedin.com/in/daiki-iwasaki-76a332255/) · [arXiv](https://arxiv.org/abs/2311.17414)
 
-I work as a **Data Scientist at Deloitte Financial Advisory** in Tokyo, applying machine learning, mathematical optimization, and workflow automation to financial and business problems (previously in Audit Analytics at Deloitte Touche Tohmatsu LLC). I earned my M.S. in Science from Nagoya University (2024, Laboratory of Galaxy Evolution) and B.S. in Science from Kumamoto University (2022).
+I work as a **Data Scientist at Deloitte Tohmatsu LLC** in Tokyo, applying machine learning, mathematical optimization, and workflow automation to financial and business problems (previously in Audit Analytics at Deloitte Touche Tohmatsu LLC). I earned my M.S. in Science from Nagoya University (2024, Laboratory of Galaxy Evolution) and B.S. in Science from Kumamoto University (2022).
 
 Outside of work, I explore galaxy evolution with AI and machine learning—using spectra, images, and cosmological simulations from SDSS, DESI, JWST, and IllustrisTNG—and build interactive web apps. Full details, manuscripts, and demos are on **[iwasakida.github.io](https://iwasakida.github.io/)**.
 
