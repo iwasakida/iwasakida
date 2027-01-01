@@ -10,6 +10,7 @@ Outside of work, I explore galaxy evolution with AI and machine learning—using
 
 ## Research
 
+- **[GalaxyUnmixing](https://github.com/iwasakida/GalaxyUnmixing)** — Comparing merger histories and image labels on 565 simulated views, with a spectral analysis of 371 MaNGA galaxies. ([Draft PDF](https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf) · [日本語](https://github.com/iwasakida/GalaxyUnmixing/blob/main/README.ja.md))
 - **[GalaxyFlow256](https://github.com/iwasakida/GalaxyFlow256)** — Multi-band 256×256 Conditional Latent Flow Matching for realistic Optical (SDSS/Legacy DR10) and JWST NIRCam (CEERS) galaxy synthesis, integrated into cosmic merger-tree visualization. ([日本語](https://github.com/iwasakida/GalaxyFlow256/blob/main/README.ja.md))
 - **[MergerTreeInfoLimit](https://github.com/iwasakida/MergerTreeInfoLimit)** — Conditional Tree-GNN mapping the information limits of galaxy observables in reconstructing baryonic merger trees in IllustrisTNG. ([Paper PDF](https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf) · [日本語](https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/README.ja.md))
 - **[Satellite Quenching Survival](https://github.com/iwasakida/SatelliteQuenchingSurvival)** — Survival analysis and competing-risks estimation of satellite galaxy quenching hazard functions in IllustrisTNG and DESI DR1. ([Paper PDF](https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf) · [日本語](https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/README.ja.md))

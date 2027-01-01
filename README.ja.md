@@ -10,6 +10,7 @@
 
 ## 主な研究
 
+- **[GalaxyUnmixing](https://github.com/iwasakida/GalaxyUnmixing)** — 模擬銀河565投影で合体履歴と画像判定を比較し、MaNGAの実銀河371件のスペクトルを再解析しました。 ([論文草稿 PDF](https://github.com/iwasakida/GalaxyUnmixing/blob/main/paper/manuscript.pdf) · [English](https://github.com/iwasakida/GalaxyUnmixing/blob/main/README.md))
 - **[GalaxyFlow256](https://github.com/iwasakida/GalaxyFlow256)** — 物理量・赤方偏移・バンド（可視光 SDSS/DR10 ＆ JWST NIRCam CEERS）条件付き 256×256 銀河生成モデル。合体ツリー可視化にも統合。（[日本語 README](https://github.com/iwasakida/GalaxyFlow256/blob/main/README.ja.md)）
 - **[MergerTreeInfoLimit](https://github.com/iwasakida/MergerTreeInfoLimit)** — 条件付き Tree-GNN によるバリオン付き銀河合体ツリーの生成と、観測量が持つ情報限界の定量化（IllustrisTNG）。（[論文 PDF](https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/paper/manuscript.pdf) · [日本語 README](https://github.com/iwasakida/MergerTreeInfoLimit/blob/main/README.ja.md)）
 - **[Satellite Quenching Survival](https://github.com/iwasakida/SatelliteQuenchingSurvival)** — IllustrisTNG と DESI DR1 を用いた衛星銀河クエンチングの生存時間解析・競合リスク推定。（[論文 PDF](https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/paper/manuscript.pdf) · [日本語 README](https://github.com/iwasakida/SatelliteQuenchingSurvival/blob/main/README.ja.md)）
